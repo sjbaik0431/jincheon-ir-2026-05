@@ -1,0 +1,48 @@
+{
+  "matched_high_confidence": [
+    {"company": "코스메카코리아", "corp_code": "00763473", "stock_code": "241710", "note": "코스피 상장"},
+    {"company": "에코프로HN", "corp_code": "01566248", "stock_code": "383310", "dart_name": "에코프로에이치엔", "note": "코스닥 상장"},
+    {"company": "에스폴리텍", "corp_code": "00340272", "stock_code": "050760", "note": "코스닥 상장"},
+    {"company": "그린광학", "corp_code": "00677486", "stock_code": "0015G0"},
+    {"company": "한국바이오팜", "corp_code": "01623367"},
+    {"company": "창성시트", "corp_code": "00923677"},
+    {"company": "면사랑", "corp_code": "00301477"},
+    {"company": "삼표레일웨이", "corp_code": "00998963"},
+    {"company": "티비원", "corp_code": "00805292"},
+    {"company": "에이치케이이앤이", "corp_code": "01841626"},
+    {"company": "삼전순약공업", "corp_code": "00478803"},
+    {"company": "엘이디라이텍", "corp_code": "00871611"},
+    {"company": "에스비티엘첨단소재", "corp_code": "01424401"},
+    {"company": "수정케미칼", "corp_code": "01959952"},
+    {"company": "선재하이테크", "corp_code": "00342182"},
+    {"company": "퓨엠", "corp_code": "01546509"},
+    {"company": "대영농원", "corp_code": "01030318", "dart_name": "농업회사법인대영농원"},
+    {"company": "경신전선", "corp_code": "01150685"},
+    {"company": "광스틸", "corp_code": "00603393", "note": "청주 본사 위치 일치 가능성"}
+  ],
+  "ambiguous_need_manual_check": [
+    {"company": "이포트", "candidate": "01975260", "reason": "동명 6개사 존재"},
+    {"company": "세림", "candidates": "20개+", "reason": "동명 20개 - 청주 본사 확인 필요"},
+    {"company": "두하", "candidate": "00258625", "ceo_in_excel": "안덕기"},
+    {"company": "삼진푸드", "candidate": "01101005", "dart_name": "농업회사법인삼진푸드"},
+    {"company": "국제전기", "candidate": "00104759", "ceo_in_excel": "박진만"},
+    {"company": "조인", "candidate": "00474205", "dart_name": "농업회사법인조인", "reason": "계란가공업"},
+    {"company": "케미콘", "candidate": null, "reason": "유사명 1건이나 업종 불일치"},
+    {"company": "우정산업", "candidate": null, "reason": "우정산업개발 1건이나 업종 다름"}
+  ],
+  "not_found_in_dart": [
+    "DIG에어가스", "SK에코플랜트(그룹사·자회사 검색 필요)", "코리나", "엠에스와이어",
+    "한국소방산업기술원", "엔에스월드", "이롬농업회사법인", "마이셀",
+    "건곤지오텍", "엘리트산업", "제이크컴퍼니", "오션에스비",
+    "제이지로지스틱스", "DCT멀티리얼", "일진테크", "삼양",
+    "제이엔티지", "신규법인설립예정", "제이컴(모호)", "화진(20개+)", "금진(10개+)",
+    "유일(20개+)", "넥스(콘크리트관 업종 불일치)"
+  ],
+  "summary": {
+    "total": 51,
+    "high_confidence_match": 19,
+    "ambiguous": 8,
+    "not_found": 24,
+    "matched_rate": "37%"
+  }
+}

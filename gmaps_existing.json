@@ -1,0 +1,1681 @@
+[
+  {
+    "title": "(주)두하",
+    "categoryName": "제조업체",
+    "address": "대한민국 서울특별시 중구 을지로 167",
+    "city": "중구",
+    "state": "서울특별시",
+    "phone": "+82 2-2267-0907",
+    "phoneUnformatted": "+82222670907",
+    "location": {
+      "lat": 37.5667774,
+      "lng": 126.9966068
+    },
+    "placeId": "ChIJlfVOLOCifDUR1Ul9ydMo49U",
+    "searchString": "두하 송파",
+    "rank": 2
+  },
+  {
+    "title": "(주)넥스젬",
+    "categoryName": "플라스틱 제품 공급업체",
+    "address": "대한민국 충청북도 청주시 청원구 북이면 내수로 796-52",
+    "city": "청주시",
+    "state": "충청북도",
+    "phone": "+82 43-212-3352",
+    "phoneUnformatted": "+82432123352",
+    "totalScore": 4.7,
+    "reviewsCount": 6,
+    "location": {
+      "lat": 36.72854,
+      "lng": 127.5459506
+    },
+    "placeId": "ChIJvRxJYh3bZDURUINEWqqDSNE",
+    "searchString": "넥스 청주",
+    "rank": 2
+  },
+  {
+    "title": "커넥트현대 청주",
+    "categoryName": "쇼핑몰",
+    "address": "대한민국 충청북도 청주시 흥덕구 2순환로 1225",
+    "city": "청주시",
+    "state": "충청북도",
+    "website": "https://www.ehyundai.com/mobile/branch/DP/branch.do?branchType=10&branchCd=B00179000",
+    "domain": "ehyundai.com",
+    "totalScore": 4.2,
+    "reviewsCount": 52,
+    "location": {
+      "lat": 36.6268125,
+      "lng": 127.4304605
+    },
+    "placeId": "ChIJ1xP1cwApZTURZq5zlWXbj48",
+    "facebooks": [
+      "https://www.facebook.com/eHYUNDAI"
+    ],
+    "instagrams": [
+      "https://www.instagram.com/the_hyundai",
+      "https://www.instagram.com/connect_hyundai_cheongju"
+    ],
+    "youtubes": [
+      "https://www.youtube.com/channel/UCqaSfiTyF72tSdi5TZ-HHmg",
+      "https://youtube.com/@thehyundaiculture",
+      "https://m.youtube.com/channel/UCqaSfiTyF72tSdi5TZ-HHmg",
+      "https://www.youtube.com/watch?v=_AsBR8N5Qqk",
+      "https://www.youtube.com/watch?v=6xPjSzq0e3M",
+      "https://www.youtube.com/watch?v=DHp_vjKkiTo",
+      "https://www.youtube.com/watch?v=wSOPz4s5p1c"
+    ],
+    "searchString": "넥스 청주",
+    "rank": 1
+  },
+  {
+    "title": "두하우컨설팅",
+    "categoryName": "회사 사무실",
+    "address": "대한민국 서울특별시 송파구 올림픽로 342",
+    "city": "송파구",
+    "state": "서울특별시",
+    "website": "http://dohow.co.kr/",
+    "totalScore": 5,
+    "reviewsCount": 1,
+    "location": {
+      "lat": 37.5156421,
+      "lng": 127.1082615
+    },
+    "placeId": "ChIJMfWPuFehfDURGRI0d67zCys",
+    "searchString": "두하 송파",
+    "rank": 1
+  },
+  {
+    "title": "(주)건곤지오텍",
+    "address": "대한민국 진천군",
+    "city": "진천군",
+    "phone": "+82 43-536-9630",
+    "phoneUnformatted": "+82435369630",
+    "website": "http://www.gungon.co.kr/",
+    "domain": "gungon.co.kr",
+    "totalScore": 5,
+    "reviewsCount": 2,
+    "location": {
+      "lat": 36.8787673,
+      "lng": 127.5246859
+    },
+    "placeId": "ChIJOw6fWpzGZDURGhR48F51BuY",
+    "searchString": "건곤지오텍 진천",
+    "rank": 1
+  },
+  {
+    "title": "대영농원식당",
+    "categoryName": "음식점",
+    "address": "대한민국 홍천군",
+    "city": "홍천군",
+    "phone": "+82 33-434-8343",
+    "phoneUnformatted": "+82334348343",
+    "totalScore": 3.9,
+    "reviewsCount": 16,
+    "location": {
+      "lat": 37.6710683,
+      "lng": 127.6590842
+    },
+    "placeId": "ChIJlT6gnGAYYzURr0iPBWEElVw",
+    "searchString": "대영농원 경북",
+    "rank": 2
+  },
+  {
+    "title": "대영농원",
+    "categoryName": "조경 서비스",
+    "address": "대한민국 경상북도 문경시 문경읍 마원리 852-5번지 KR",
+    "city": "문경시",
+    "state": "경상북도",
+    "location": {
+      "lat": 36.721828,
+      "lng": 128.0990819
+    },
+    "placeId": "ChIJSxL1XJldZDURj0W48zy-tb8",
+    "searchString": "대영농원 경북",
+    "rank": 1
+  },
+  {
+    "title": "(주)엘리트산업",
+    "categoryName": "회사",
+    "address": "대한민국 경기도 화성시 정남면 괘랑리 323-1 동",
+    "city": "화성시",
+    "state": "경기도",
+    "phone": "+82 31-354-7953",
+    "phoneUnformatted": "+82313547953",
+    "location": {
+      "lat": 37.1838336,
+      "lng": 126.9956136
+    },
+    "placeId": "ChIJt3wvQqpBezURqbTniwIWbPQ",
+    "searchString": "엘리트산업 경기",
+    "rank": 2
+  },
+  {
+    "title": "엘리트정보산업",
+    "address": "대한민국 시흥시",
+    "city": "시흥시",
+    "phone": "+82 31-318-3157",
+    "phoneUnformatted": "+82313183157",
+    "totalScore": 5,
+    "reviewsCount": 1,
+    "location": {
+      "lat": 37.435861,
+      "lng": 126.7948391
+    },
+    "placeId": "ChIJWz8-UKZkezURrkJVSX4Rm-U",
+    "searchString": "엘리트산업 경기",
+    "rank": 1
+  },
+  {
+    "title": "그린광학",
+    "categoryName": "제조업체",
+    "address": "대한민국 청원구 내덕동 36번지 청주대학교 청주시 충청북도 KR",
+    "city": "청주시",
+    "phone": "+82 43-215-8173",
+    "phoneUnformatted": "+82432158173",
+    "location": {
+      "lat": 36.6522961,
+      "lng": 127.4954006
+    },
+    "placeId": "ChIJabTBgpEnZTURQ22cEuWzuTg",
+    "searchString": "그린광학 청주",
+    "rank": 2
+  },
+  {
+    "title": "한국바이오팜",
+    "categoryName": "제조업체",
+    "address": "대한민국 충청북도 진천군 덕산읍 석장리 407",
+    "city": "진천군",
+    "state": "충청북도",
+    "phone": "+82 43-537-7772",
+    "phoneUnformatted": "+82435377772",
+    "totalScore": 4.5,
+    "reviewsCount": 2,
+    "location": {
+      "lat": 36.8904601,
+      "lng": 127.51327
+    },
+    "placeId": "ChIJgW3hX4jGZDUR-U6r-xqTTOA",
+    "searchString": "한국바이오팜 진천",
+    "rank": 1
+  },
+  {
+    "title": "(주)창성시트",
+    "categoryName": "제조업체",
+    "address": "대한민국 경기도 파주시 파주읍 향양리 697-5 KR 일부",
+    "city": "파주시",
+    "state": "경기도",
+    "phone": "+82 31-935-7500",
+    "phoneUnformatted": "+82319357500",
+    "totalScore": 1,
+    "reviewsCount": 1,
+    "location": {
+      "lat": 37.8573088,
+      "lng": 126.8127177
+    },
+    "placeId": "ChIJuYhbjMftfDURyLF8mLb0n9w",
+    "searchString": "창성시트 경기",
+    "rank": 1
+  },
+  {
+    "title": "국제전기",
+    "categoryName": "제조업체",
+    "address": "대한민국 서울특별시 중구 주교동 158",
+    "city": "중구",
+    "state": "서울특별시",
+    "phone": "+82 2-2278-3616",
+    "phoneUnformatted": "+82222783616",
+    "location": {
+      "lat": 37.568104,
+      "lng": 126.9972286
+    },
+    "placeId": "ChIJUwss_R-jfDUR2glyzUXbkZw",
+    "searchString": "국제전기 서울",
+    "rank": 2
+  },
+  {
+    "title": "(주)퓨엠",
+    "categoryName": "제조업체",
+    "address": "대한민국 기흥구 영덕동 974-10번지 408호 용인시 경기도 KR",
+    "city": "용인시",
+    "phone": "+82 31-221-6782",
+    "phoneUnformatted": "+82312216782",
+    "website": "http://fewm.co.kr/",
+    "domain": "fewm.co.kr",
+    "location": {
+      "lat": 37.2772499,
+      "lng": 127.0733492
+    },
+    "placeId": "ChIJuXlkoSRbezURBsfxNV6IZ4o",
+    "emails": [
+      "design@futuroinfo.co.kr"
+    ],
+    "searchString": "퓨엠 용인",
+    "rank": 1
+  },
+  {
+    "title": "면사랑",
+    "categoryName": "제조업체",
+    "address": "대한민국 충청북도 진천군 이월면 노원리 14-2",
+    "city": "진천군",
+    "state": "충청북도",
+    "phone": "+82 2-1522-0621",
+    "phoneUnformatted": "+82215220621",
+    "website": "http://www.noodlelovers.com/",
+    "domain": "noodlelovers.com",
+    "totalScore": 4.1,
+    "reviewsCount": 7,
+    "location": {
+      "lat": 36.901735,
+      "lng": 127.432305
+    },
+    "placeId": "ChIJC-Uyay_PZDURt2ZvZhTOxa0",
+    "instagrams": [
+      "https://www.instagram.com/noodlelovers.com_"
+    ],
+    "youtubes": [
+      "https://www.youtube.com/@noodlelovers",
+      "https://youtu.be/jaY4ERyilAs",
+      "https://youtu.be/tbYYrg3s9cc"
+    ],
+    "searchString": "면사랑 진천",
+    "rank": 1
+  },
+  {
+    "title": "(주)재우컴퍼니",
+    "categoryName": "도매업체",
+    "address": "대한민국 서울특별시 중구 을지로5가 39-1번지 601호",
+    "city": "중구",
+    "state": "서울특별시",
+    "totalScore": 5,
+    "reviewsCount": 1,
+    "location": {
+      "lat": 37.5671416,
+      "lng": 127.0027496
+    },
+    "placeId": "ChIJ2fFlAyKjfDURZa3Cot3qD_o",
+    "searchString": "제이크컴퍼니 서울",
+    "rank": 2
+  },
+  {
+    "title": "국제전기(주)",
+    "categoryName": "기술자",
+    "address": "대한민국 음성군",
+    "city": "음성군",
+    "phone": "+82 43-883-7751",
+    "phoneUnformatted": "+82438837751",
+    "website": "http://ieckr.com/",
+    "domain": "ieckr.com",
+    "totalScore": 4,
+    "reviewsCount": 6,
+    "location": {
+      "lat": 36.9758956,
+      "lng": 127.5936487
+    },
+    "placeId": "ChIJT6c10vW-ZDUReBwK25_LcZU",
+    "emails": [
+      "sales@ieckr.com"
+    ],
+    "searchString": "국제전기 서울",
+    "rank": 1
+  },
+  {
+    "title": "오션에스비",
+    "categoryName": "제조업체",
+    "address": "대한민국 충청북도 음성군 대소면 성본리 산59-4",
+    "city": "음성군",
+    "state": "충청북도",
+    "location": {
+      "lat": 36.9613293,
+      "lng": 127.5318822
+    },
+    "placeId": "ChIJmQgyMAC5ZDUR3ycZa4zrIeo",
+    "searchString": "오션에스비 음성",
+    "rank": 1
+  },
+  {
+    "title": "(주)제이지로지스틱스",
+    "categoryName": "운송회사",
+    "address": "대한민국 충청북도 음성군 금왕읍 유포리 456번지",
+    "city": "음성군",
+    "state": "충청북도",
+    "location": {
+      "lat": 36.9640597,
+      "lng": 127.5413131
+    },
+    "placeId": "ChIJjQhMuMe4ZDUReYgqo_-BRc4",
+    "searchString": "제이지로지스틱스 음성",
+    "rank": 1
+  },
+  {
+    "title": "그린광학",
+    "categoryName": "광학 제조업체",
+    "address": "대한민국 충청북도 청주시 오창읍 각리 642-5",
+    "city": "청주시",
+    "state": "충청북도",
+    "phone": "+82 43-218-2183",
+    "phoneUnformatted": "+82432182183",
+    "website": "http://www.greenopt.com/",
+    "domain": "greenopt.com",
+    "totalScore": 4.4,
+    "reviewsCount": 7,
+    "location": {
+      "lat": 36.7069531,
+      "lng": 127.4333661
+    },
+    "placeId": "ChIJyyMITbbXZDURPjsSF2UPHdI",
+    "emails": [
+      "greenoptics@greenoptics.com"
+    ],
+    "searchString": "그린광학 청주",
+    "rank": 1
+  },
+  {
+    "title": "삼표레일웨이 오송공장",
+    "categoryName": "제조업체",
+    "address": "대한민국 충청북도 청원군 오송읍 연제리 324",
+    "city": "청원군",
+    "state": "충청북도",
+    "phone": "+82 43-249-4481",
+    "phoneUnformatted": "+82432494481",
+    "website": "http://www.sampyorailway.com/",
+    "domain": "sampyorailway.com",
+    "totalScore": 3,
+    "reviewsCount": 1,
+    "location": {
+      "lat": 36.6319579,
+      "lng": 127.3104852
+    },
+    "placeId": "ChIJo0RgJa4tZTUR8ReitSevLqQ",
+    "searchString": "삼표레일웨이 청주",
+    "rank": 1
+  },
+  {
+    "title": "Jake Seoul (제이크 서울)",
+    "categoryName": "와인 바",
+    "address": "대한민국 서울특별시 용산구 지하 1층 164-1 이태원로",
+    "city": "용산구",
+    "state": "서울특별시",
+    "phone": "+82 10-2012-4156",
+    "phoneUnformatted": "+821020124156",
+    "website": "https://www.instagram.com/jake_itaewon/",
+    "domain": "instagram",
+    "totalScore": 4.9,
+    "reviewsCount": 7,
+    "location": {
+      "lat": 37.5340263,
+      "lng": 126.9923227
+    },
+    "placeId": "ChIJa0AC3yCjfDURrLY1CUqTBmo",
+    "instagrams": [
+      "https://www.instagram.com/jake_itaewon/"
+    ],
+    "searchString": "제이크컴퍼니 서울",
+    "rank": 1
+  },
+  {
+    "title": "(주)삼진푸드",
+    "categoryName": "식품 제조 공급",
+    "address": "대한민국 충청북도 진천군 덕산읍 합목리 280-2",
+    "city": "진천군",
+    "state": "충청북도",
+    "phone": "+82 43-536-5447",
+    "phoneUnformatted": "+82435365447",
+    "website": "http://www.samjinfoods.co.kr/",
+    "domain": "samjinfoods.co.kr",
+    "totalScore": 5,
+    "reviewsCount": 1,
+    "location": {
+      "lat": 36.909962,
+      "lng": 127.4952038
+    },
+    "placeId": "ChIJq6mx-EPGZDUR71xiZU5RCs8",
+    "phones": [
+      "043-536-5446",
+      "080-272-5252"
+    ],
+    "youtubes": [
+      "www.youtube.com/embed/c1s0ehFopOo",
+      "https://www.youtube.com/watch?v=c1s0ehFopOo",
+      "https://www.youtube.com/watch?v=1wpBRiSb__Y"
+    ],
+    "searchString": "삼진푸드 진천",
+    "rank": 1
+  },
+  {
+    "title": "에코프로",
+    "categoryName": "제조업체",
+    "address": "대한민국 충청북도 청주시 청원구 오창읍 과학산업2로",
+    "city": "청주시",
+    "state": "충청북도",
+    "phone": "+82 43-714-7831",
+    "phoneUnformatted": "+82437147831",
+    "website": "http://www.ecopro.co.kr/",
+    "domain": "ecopro.co.kr",
+    "totalScore": 4,
+    "reviewsCount": 4,
+    "location": {
+      "lat": 36.7264524,
+      "lng": 127.4456551
+    },
+    "placeId": "ChIJia7RlQrXZDUR4ngBWFMGEGM",
+    "phones": [
+      "043-240-7700"
+    ],
+    "youtubes": [
+      "https://www.youtube.com/@ecopro_group"
+    ],
+    "searchString": "에코프로에이치엔 청주",
+    "rank": 1
+  },
+  {
+    "title": "조인난가공공장",
+    "categoryName": "제조업체",
+    "address": "대한민국 충청북도 음성군 맹동면 쌍정리 771",
+    "city": "음성군",
+    "state": "충청북도",
+    "phone": "+82 43-881-6230",
+    "phoneUnformatted": "+82438816230",
+    "totalScore": 5,
+    "reviewsCount": 1,
+    "location": {
+      "lat": 36.9192353,
+      "lng": 127.5642087
+    },
+    "placeId": "ChIJYZM01bnAZDURGrsh9TEb5sg",
+    "searchString": "조인 계란가공",
+    "rank": 1
+  },
+  {
+    "title": "제이앤티",
+    "categoryName": "제조업체",
+    "address": "대한민국 향남읍 증거리 345-4번지 화성시 경기도 KR",
+    "city": "화성시",
+    "location": {
+      "lat": 37.1352273,
+      "lng": 126.9764219
+    },
+    "placeId": "ChIJVetexpQ_ezUR_VE6nu2s42A",
+    "searchString": "제이엔티지 화성",
+    "rank": 2
+  },
+  {
+    "title": "에코프로비엠",
+    "categoryName": "제조업체",
+    "address": "대한민국 충청북도 청주시 청원구 오창읍 2산단로 100",
+    "city": "청주시",
+    "state": "충청북도",
+    "phone": "+82 43-240-7700",
+    "phoneUnformatted": "+82432407700",
+    "website": "https://www.ecoprobm.co.kr/",
+    "domain": "ecoprobm.com",
+    "totalScore": 4.2,
+    "reviewsCount": 13,
+    "location": {
+      "lat": 36.7309907,
+      "lng": 127.44966
+    },
+    "placeId": "ChIJ28foiWzXZDURgbZOTTco0kc",
+    "youtubes": [
+      "https://www.youtube.com/@ecopro_group"
+    ],
+    "searchString": "에코프로에이치엔 청주",
+    "rank": 2
+  },
+  {
+    "title": "일진테크",
+    "categoryName": "전자제품 제조업체",
+    "address": "대한민국 시흥시",
+    "city": "시흥시",
+    "location": {
+      "lat": 37.435493,
+      "lng": 126.836528
+    },
+    "placeId": "ChIJ24JMj5BjezURd7cNxm9wmUY",
+    "searchString": "일진테크 자동차도장",
+    "rank": 2
+  },
+  {
+    "title": "(주)화진",
+    "categoryName": "제조업체",
+    "address": "대한민국 충청북도 보은군 장안면 구인리 182-13",
+    "city": "보은군",
+    "state": "충청북도",
+    "phone": "+82 43-544-8291",
+    "phoneUnformatted": "+82435448291",
+    "location": {
+      "lat": 36.4694044,
+      "lng": 127.7673962
+    },
+    "placeId": "ChIJeSlIvgobZTURI2VRjiDloWw",
+    "searchString": "화진 충북",
+    "rank": 2
+  },
+  {
+    "title": "(주)일진테크",
+    "categoryName": "자동차 부품 제조업체",
+    "address": "대한민국 경상북도 경주시 외동읍 관문로 839-62 KR",
+    "city": "경주시",
+    "state": "경상북도",
+    "phone": "+82 54-624-1030",
+    "phoneUnformatted": "+82546241030",
+    "website": "http://iljin-tech.co.kr/",
+    "domain": "iljin-tech.co.kr",
+    "totalScore": 5,
+    "reviewsCount": 1,
+    "location": {
+      "lat": 35.6562924,
+      "lng": 129.2905031
+    },
+    "placeId": "ChIJkT_uoxw1ZjURn2VZHAU5ULI",
+    "searchString": "일진테크 자동차도장",
+    "rank": 1
+  },
+  {
+    "title": "제이컴정보통신",
+    "categoryName": "컴퓨터 관련용품점",
+    "address": "대한민국 경기도 고양시 덕양구 동산동 376 삼송 테크노 밸리 A 동 237 호",
+    "city": "고양시",
+    "state": "경기도",
+    "phone": "+82 2-714-6001",
+    "phoneUnformatted": "+8227146001",
+    "website": "http://www.jcominfo.co.kr/",
+    "domain": "jcominfo.co.kr",
+    "location": {
+      "lat": 37.640892,
+      "lng": 126.899051
+    },
+    "placeId": "ChIJ1c7ESW2XfDURsCsSj96lw_0",
+    "searchString": "제이컴 재활용",
+    "rank": 2
+  },
+  {
+    "title": "디씨티",
+    "categoryName": "제조업체",
+    "address": "대한민국 경기도 오산시 가장산업서북로 103-5",
+    "city": "오산시",
+    "state": "경기도",
+    "phone": "+82 31-605-4000",
+    "phoneUnformatted": "+82316054000",
+    "website": "http://www.linearworld.com/",
+    "domain": "linearworld.com",
+    "totalScore": 3.6,
+    "reviewsCount": 8,
+    "location": {
+      "lat": 37.17069,
+      "lng": 127.0311212
+    },
+    "placeId": "ChIJc-dqbz5CezUR-o57ux9fklQ",
+    "emails": [
+      "dctmail@linearworld.com"
+    ],
+    "searchString": "DCT멀티리얼 진천",
+    "rank": 1
+  },
+  {
+    "title": "(주)경신전선",
+    "categoryName": "제조업체",
+    "address": "대한민국 충청남도 천안시 서북구 입장면 연곡길 567",
+    "city": "천안시",
+    "state": "충청남도",
+    "phone": "+82 41-539-3600",
+    "phoneUnformatted": "+82415393600",
+    "website": "http://kscable.co.kr/",
+    "domain": "kscable.co.kr",
+    "totalScore": 5,
+    "reviewsCount": 1,
+    "location": {
+      "lat": 36.9523167,
+      "lng": 127.1907041
+    },
+    "placeId": "ChIJITKJBBMxezUREXlY7usIv20",
+    "searchString": "경신전선 충남",
+    "rank": 1
+  },
+  {
+    "title": "조이컴",
+    "categoryName": "재활용센터",
+    "address": "대한민국 경상북도 경산시 사동 박물관로 41 KR 641-11 박물관로 41",
+    "city": "경산시",
+    "state": "경상북도",
+    "phone": "+82 10-4514-5074",
+    "phoneUnformatted": "+821045145074",
+    "website": "https://www.zoy.co.kr/",
+    "domain": "zoy.co.kr",
+    "totalScore": 4.8,
+    "reviewsCount": 4,
+    "location": {
+      "lat": 35.8152065,
+      "lng": 128.7630578
+    },
+    "placeId": "ChIJw2_d1J0OZjUR8ix_lMxtPec",
+    "emails": [
+      "abinado@naver.com"
+    ],
+    "phones": [
+      "053-801-5074",
+      "010-4514-5074"
+    ],
+    "facebooks": [
+      "https://www.facebook.com/zoy.co.kr"
+    ],
+    "instagrams": [
+      "https://www.instagram.com/zoy.co.kr",
+      "http://www.instagram.com/zoy.co.kr"
+    ],
+    "youtubes": [
+      "https://youtu.be/ZOiR2dCyN5A",
+      "https://youtube.com/shorts",
+      "https://youtu.be/8TY-iRGpQFA",
+      "https://youtu.be/WHv_3nmoXFc",
+      "https://youtu.be/Qc7x-VTTYic",
+      "https://youtu.be/1OD1nv2Gczs",
+      "https://www.youtube.com/channel/UCQWa4OjDmyEbRsrlVn4HIXQ"
+    ],
+    "searchString": "제이컴 재활용",
+    "rank": 1
+  },
+  {
+    "title": "(주)화진",
+    "categoryName": "제조업체",
+    "address": "대한민국 충청북도 진천군",
+    "city": "진천군",
+    "state": "충청북도",
+    "phone": "+82 43-535-3522",
+    "phoneUnformatted": "+82435353522",
+    "website": "http://www.hwajinchem.com/",
+    "domain": "hwajinchem.com",
+    "totalScore": 3,
+    "reviewsCount": 2,
+    "location": {
+      "lat": 36.8924644,
+      "lng": 127.4854872
+    },
+    "placeId": "ChIJ32eevarJZDURSMlgUEkt89U",
+    "emails": [
+      "hwajin@hwajinchem.com"
+    ],
+    "searchString": "화진 충북",
+    "rank": 1
+  },
+  {
+    "title": "삼양라운드스퀘어 빌딩(명동 본사)",
+    "categoryName": "식품가공업체",
+    "address": "대한민국 서울특별시 중구 퇴계로 159 삼양라운드스퀘어빌딩",
+    "city": "중구",
+    "state": "서울특별시",
+    "phone": "+82 2-940-3000",
+    "phoneUnformatted": "+8229403000",
+    "website": "https://www.samyangfoods.com/kor/index.do",
+    "domain": "samyangfoods.com",
+    "totalScore": 4,
+    "reviewsCount": 61,
+    "location": {
+      "lat": 37.5617391,
+      "lng": 126.989899
+    },
+    "placeId": "ChIJGYGu0Ya8fDUR9EcP64NMXm0",
+    "emails": [
+      "information@roundsquare.ai",
+      "csteam@roundsquare.ai",
+      "cs@samyangfoods.com",
+      "information@samyangfoods.com",
+      "pr@samyangfoods.com",
+      "jinree@samyangfoods.com",
+      "syfood1@samyangfoods.com"
+    ],
+    "facebooks": [
+      "https://www.facebook.com/samyangfoods",
+      "www.facebook.com/samyangfoods"
+    ],
+    "instagrams": [
+      "https://www.instagram.com/samyangfoods",
+      "www.instagram.com/samyangfoods"
+    ],
+    "youtubes": [
+      "https://www.youtube.com/embed/-pMAHu9i180",
+      "https://www.youtube.com/embed/3n8Dtth6jGg"
+    ],
+    "searchString": "삼양 서울",
+    "rank": 1
+  },
+  {
+    "title": "제이앤티지",
+    "categoryName": "연구소",
+    "address": "대한민국 경기도 화성시 정남면 내향안길 240-11",
+    "city": "화성시",
+    "state": "경기도",
+    "phone": "+82 70-4050-3148",
+    "phoneUnformatted": "+827040503148",
+    "website": "http://www.thejntg.com/",
+    "domain": "thejntg.com",
+    "location": {
+      "lat": 37.1348359,
+      "lng": 126.9975807
+    },
+    "placeId": "ChIJPxSxSMM_ezURZcjwD4f304Y",
+    "emails": [
+      "dylee@thejnt.com",
+      "jwadmin@thejnt.com",
+      "ilnoli@thejnt.com",
+      "jntcir@thejnt.com"
+    ],
+    "linkedIns": [
+      "https://www.linkedin.com/company/jntg"
+    ],
+    "youtubes": [
+      "https://www.youtube.com/watch?v=LasdSNQ0Fj8"
+    ],
+    "searchString": "제이엔티지 화성",
+    "rank": 1
+  },
+  {
+    "title": "티비산업",
+    "categoryName": "제조업체",
+    "address": "대한민국 진천군",
+    "city": "진천군",
+    "totalScore": 4,
+    "reviewsCount": 1,
+    "location": {
+      "lat": 36.7785424,
+      "lng": 127.4177639
+    },
+    "placeId": "ChIJscEKVCTRZDURWwGpqtjus3A",
+    "searchString": "티비원 진천",
+    "rank": 1
+  },
+  {
+    "title": "엠에스와이어",
+    "categoryName": "제조업체",
+    "address": "대한민국 진천군",
+    "city": "진천군",
+    "phone": "+82 43-532-4197",
+    "phoneUnformatted": "+82435324197",
+    "totalScore": 1,
+    "reviewsCount": 1,
+    "location": {
+      "lat": 36.9299811,
+      "lng": 127.5005616
+    },
+    "placeId": "ChIJM3lg56_HZDURULqnlkDJ_Vw",
+    "searchString": "엠에스와이어 진천",
+    "rank": 1
+  },
+  {
+    "title": "오비아코리아",
+    "categoryName": "제조업체",
+    "address": "대한민국 충청북도 진천군 문백면 사양리 627-4",
+    "city": "진천군",
+    "state": "충청북도",
+    "phone": "+82 43-534-7255",
+    "phoneUnformatted": "+82435347255",
+    "totalScore": 5,
+    "reviewsCount": 1,
+    "location": {
+      "lat": 36.8318818,
+      "lng": 127.4589727
+    },
+    "placeId": "ChIJ16WbFfvPZDUREBBYLSU3VZo",
+    "searchString": "코리나 진천",
+    "rank": 2
+  },
+  {
+    "title": "에이치케이이앤이",
+    "categoryName": "회사 사무실",
+    "address": "대한민국 충청북도 청주시 청원구 오창읍 창리길 18-4",
+    "city": "청주시",
+    "state": "충청북도",
+    "location": {
+      "lat": 36.7396494,
+      "lng": 127.455689
+    },
+    "placeId": "ChIJY-cJawHXZDURamWxrDjnfDI",
+    "searchString": "에이치케이이앤이 청주",
+    "rank": 1
+  },
+  {
+    "title": "청주광스틸",
+    "categoryName": "철강 대리점",
+    "address": "대한민국 충청북도 청주시 흥덕구 가경동 1581",
+    "city": "청주시",
+    "state": "충청북도",
+    "phone": "+82 43-232-9894",
+    "phoneUnformatted": "+82432329894",
+    "location": {
+      "lat": 36.6178084,
+      "lng": 127.4402293
+    },
+    "placeId": "ChIJDxwCQc8oZTURRTxvLIono9c",
+    "searchString": "광스틸 청주",
+    "rank": 2
+  },
+  {
+    "title": "코스메카코리아",
+    "categoryName": "제조업체",
+    "address": "대한민국 충청북도 음성군 대소면 대금로196번길 17-12",
+    "city": "음성군",
+    "state": "충청북도",
+    "phone": "+82 43-535-7161",
+    "phoneUnformatted": "+82435357161",
+    "totalScore": 4.5,
+    "reviewsCount": 4,
+    "location": {
+      "lat": 36.9781088,
+      "lng": 127.4664915
+    },
+    "placeId": "ChIJEQUl-vi3ZDURJpNsjNfBlXI",
+    "searchString": "코스메카코리아 음성",
+    "rank": 1
+  },
+  {
+    "title": "(주)광스틸",
+    "categoryName": "제조업체",
+    "address": "대한민국 충청북도 청주시 현도면 중삼리 293-1",
+    "city": "청주시",
+    "state": "충청북도",
+    "phone": "+82 43-260-3500",
+    "phoneUnformatted": "+82432603500",
+    "website": "http://www.theksteel.com/",
+    "domain": "theksteel.com",
+    "totalScore": 3.6,
+    "reviewsCount": 9,
+    "location": {
+      "lat": 36.5118469,
+      "lng": 127.4104097
+    },
+    "placeId": "ChIJeVIzwqYxZTURL-lOuj-ZZUo",
+    "searchString": "광스틸 청주",
+    "rank": 1
+  },
+  {
+    "title": "wj우정산업",
+    "categoryName": "생활용품점",
+    "address": "대한민국 서울특별시 구로구 구로동 구로중앙로 197 21동 103호",
+    "city": "구로구",
+    "state": "서울특별시",
+    "phone": "+82 2-2634-5670",
+    "phoneUnformatted": "+82226345670",
+    "totalScore": 5,
+    "reviewsCount": 1,
+    "location": {
+      "lat": 37.5032025,
+      "lng": 126.8781546
+    },
+    "placeId": "ChIJ6wmwMO2ffDURg4hBl3uuEf0",
+    "searchString": "우정산업 서울",
+    "rank": 2
+  },
+  {
+    "title": "우정산업",
+    "categoryName": "제조업체",
+    "address": "대한민국 답십리동 957-22번지 마동 32호 동대문구 서울특별시 KR",
+    "state": "서울특별시",
+    "phone": "+82 2-2216-6484",
+    "phoneUnformatted": "+82222166484",
+    "location": {
+      "lat": 37.5649335,
+      "lng": 127.0589863
+    },
+    "placeId": "ChIJWwSI1kq7fDURZ_ofcygo2vo",
+    "searchString": "우정산업 서울",
+    "rank": 1
+  },
+  {
+    "title": "삼양홀딩스",
+    "categoryName": "회사 사무실",
+    "address": "대한민국 서울특별시 종로구 종로33길 31",
+    "city": "종로구",
+    "state": "서울특별시",
+    "phone": "+82 2-740-7114",
+    "phoneUnformatted": "+8227407114",
+    "website": "https://www.samyang.com/",
+    "totalScore": 4.4,
+    "reviewsCount": 5,
+    "location": {
+      "lat": 37.5724789,
+      "lng": 127.0009671
+    },
+    "placeId": "ChIJE-N7yCajfDURJWBMnjm7wmA",
+    "searchString": "삼양 서울",
+    "rank": 2
+  },
+  {
+    "title": "엘이디라이텍(주)",
+    "categoryName": "제조업체",
+    "address": "대한민국 세종특별자치시 부강면 금호선말길 81",
+    "city": "세종특별자치시",
+    "phone": "+82 43-263-3308",
+    "phoneUnformatted": "+82432633308",
+    "website": "http://www.ledlitek.com/",
+    "domain": "ledlitek.com",
+    "location": {
+      "lat": 36.4997444,
+      "lng": 127.3623559
+    },
+    "placeId": "ChIJ_3VAP-0zZTUR7PGtno3GjzI",
+    "emails": [
+      "ledlitek@ledlitek.com"
+    ],
+    "searchString": "엘이디라이텍 세종",
+    "rank": 1
+  },
+  {
+    "title": "케미콘시스템(주)",
+    "categoryName": "회사 사무실",
+    "address": "대한민국 충청북도 진천군 광혜원면 죽현리 172-1 KR",
+    "city": "진천군",
+    "state": "충청북도",
+    "phone": "+82 43-532-4241",
+    "phoneUnformatted": "+82435324241",
+    "website": "http://www.chemiconsys.com/",
+    "domain": "chemiconsys.com",
+    "totalScore": 4.7,
+    "reviewsCount": 6,
+    "location": {
+      "lat": 36.9447496,
+      "lng": 127.423989
+    },
+    "placeId": "ChIJjRq4GQLJZDURdCp079Iap44",
+    "searchString": "케미콘 진천",
+    "rank": 1
+  },
+  {
+    "title": "세림다방",
+    "categoryName": "차 전문점",
+    "address": "대한민국 충청북도 진천군 진천읍 읍내리 294-1",
+    "city": "진천군",
+    "state": "충청북도",
+    "phone": "+82 43-533-5877",
+    "phoneUnformatted": "+82435335877",
+    "location": {
+      "lat": 36.8579589,
+      "lng": 127.4433433
+    },
+    "placeId": "ChIJf_gi77zPZDURX2mMJFTJPCA",
+    "searchString": "세림 진천",
+    "rank": 1
+  },
+  {
+    "title": "(주)에스비티엘첨단소재",
+    "categoryName": "제조업체",
+    "address": "대한민국 경기도 화성시 우정읍 쌍봉로 634-93",
+    "city": "화성시",
+    "state": "경기도",
+    "phone": "+82 70-8656-0655",
+    "phoneUnformatted": "+827086560655",
+    "website": "http://www.sbtlam.com/",
+    "domain": "sbtlam.com",
+    "totalScore": 3,
+    "reviewsCount": 1,
+    "location": {
+      "lat": 37.1286274,
+      "lng": 126.8022246
+    },
+    "placeId": "ChIJO5bsP-0RezURS6GebED_zng",
+    "emails": [
+      "intbiz@sbtlam.com"
+    ],
+    "searchString": "에스비티엘첨단소재 경기",
+    "rank": 1
+  },
+  {
+    "title": "SK에코플랜트 명동사무소",
+    "categoryName": "건설",
+    "address": "대한민국 서울특별시 중구 명동1가 59-5번지",
+    "city": "중구",
+    "state": "서울특별시",
+    "phone": "+82 2-3700-7114",
+    "phoneUnformatted": "+82237007114",
+    "website": "http://www.skec.co.kr/",
+    "totalScore": 4,
+    "reviewsCount": 3,
+    "location": {
+      "lat": 37.5641741,
+      "lng": 126.9829136
+    },
+    "placeId": "ChIJ_ZxHL-iifDURDIkYth9Nn1A",
+    "searchString": "SK에코플랜트 서울",
+    "rank": 2
+  },
+  {
+    "title": "SK ecoplant",
+    "categoryName": "건설회사",
+    "address": "대한민국 서울특별시 종로구 종로1.2.3.4가동 율곡로2길 19",
+    "city": "종로구",
+    "state": "서울특별시",
+    "phone": "+82 2-3700-7114",
+    "phoneUnformatted": "+82237007114",
+    "website": "http://www.skec.co.kr/",
+    "totalScore": 4.2,
+    "reviewsCount": 69,
+    "location": {
+      "lat": 37.5745185,
+      "lng": 126.9809768
+    },
+    "placeId": "ChIJp1ZxBOGifDUR6FR1kh7JaFY",
+    "searchString": "SK에코플랜트 서울",
+    "rank": 1
+  },
+  {
+    "title": "(주)이포트 본사",
+    "categoryName": "회사",
+    "address": "대한민국 경기도 광주시 도척면 다람로36번길 65-10",
+    "city": "광주시",
+    "state": "경기도",
+    "phone": "+82 31-798-6067",
+    "phoneUnformatted": "+82317986067",
+    "website": "http://www.e-port.co.kr/",
+    "domain": "e-port.co.kr",
+    "totalScore": 4,
+    "reviewsCount": 2,
+    "location": {
+      "lat": 37.3320899,
+      "lng": 127.3151137
+    },
+    "placeId": "ChIJeWXqTd5UYzURndX3-rnf85M",
+    "emails": [
+      "sales@e-port.co.kr",
+      "info@e-port.co.kr"
+    ],
+    "searchString": "이포트 경기",
+    "rank": 1
+  },
+  {
+    "title": "(주)이롬",
+    "categoryName": "제조업체",
+    "address": "대한민국 강원특별자치도 춘천시 퇴계동 859-2",
+    "city": "춘천시",
+    "state": "강원특별자치도",
+    "phone": "+82 33-262-6292",
+    "phoneUnformatted": "+82332626292",
+    "totalScore": 5,
+    "reviewsCount": 1,
+    "location": {
+      "lat": 37.8435427,
+      "lng": 127.7413037
+    },
+    "placeId": "ChIJn49tlRXkYjURZQFE_TUdAyY",
+    "searchString": "이롬농업회사법인 강원",
+    "rank": 1
+  },
+  {
+    "title": "디아이지에어가스 대전공장",
+    "address": "대한민국 대전광역시 대덕구 신일동 1682-5",
+    "city": "대덕구",
+    "state": "대전광역시",
+    "phone": "+82 42-935-6612",
+    "phoneUnformatted": "+82429356612",
+    "website": "https://www.hankyung.com/finance/article/2019110308981",
+    "domain": "hankyung.com",
+    "location": {
+      "lat": 36.4424568,
+      "lng": 127.408348
+    },
+    "placeId": "ChIJOyrPNvI2ZTUR8Rb2oe2DOvU",
+    "emails": [
+      "//www.tiktok.com/@hankyung.com",
+      "leedh@hankyung.com",
+      "qurasoha@hankyung.com",
+      "kongzi@hankyung.com",
+      "realist@hankyung.com",
+      "selee@hankyung.com"
+    ],
+    "phones": [
+      "1577-5454"
+    ],
+    "facebooks": [
+      "https://www.facebook.com/hankyungmedia"
+    ],
+    "instagrams": [
+      "https://www.instagram.com/hankyungmedia_official"
+    ],
+    "youtubes": [
+      "https://www.youtube.com/@hkglobalmarket",
+      "https://www.youtube.com/@hk_koreamarket",
+      "https://www.youtube.com/@jipconomy",
+      "https://www.youtube.com/embed/RTOdJMa8SoI",
+      "https://www.youtube.com/embed/6-unS_v4cEQ",
+      "https://www.youtube.com/embed/mWqhnNvy7us"
+    ],
+    "searchString": "DIG에어가스 대전",
+    "rank": 1
+  },
+  {
+    "title": "(주)수정케미칼",
+    "categoryName": "화학 공장",
+    "address": "대한민국 진천군",
+    "city": "진천군",
+    "phone": "+82 43-537-0080",
+    "phoneUnformatted": "+82435370080",
+    "totalScore": 5,
+    "reviewsCount": 1,
+    "location": {
+      "lat": 36.7719308,
+      "lng": 127.4483727
+    },
+    "placeId": "ChIJ-38Zob_QZDURv--TztLq5P4",
+    "searchString": "수정케미칼 진천",
+    "rank": 1
+  },
+  {
+    "title": "(주)코리나",
+    "categoryName": "제조업체",
+    "address": "대한민국 진천군",
+    "city": "진천군",
+    "website": "http://www.korina-int.com/",
+    "domain": "korina-int.com",
+    "totalScore": 4,
+    "reviewsCount": 3,
+    "location": {
+      "lat": 36.7818044,
+      "lng": 127.4486201
+    },
+    "placeId": "ChIJMfQq7JLQZDURSCLm8qzWNEs",
+    "emails": [
+      "korina@korina-int.com",
+      "chris@korina-int.com"
+    ],
+    "phones": [
+      "+82-43-930-2700"
+    ],
+    "searchString": "코리나 진천",
+    "rank": 1
+  },
+  {
+    "title": "(주)NS월드",
+    "categoryName": "기계류 상점",
+    "address": "대한민국 충청북도 청주시 북이면 옥수리",
+    "city": "청주시",
+    "state": "충청북도",
+    "phone": "+82 43-233-1630",
+    "phoneUnformatted": "+82432331630",
+    "website": "http://nsworld.kr.ec21.com/",
+    "domain": "ec21.co.kr",
+    "location": {
+      "lat": 36.7669315,
+      "lng": 127.5586152
+    },
+    "placeId": "ChIJkWH1tJ7cZDURswhQ11iN4DU",
+    "emails": [
+      "contact@ec21.com"
+    ],
+    "facebooks": [
+      "https://www.facebook.com/EC21Korea"
+    ],
+    "searchString": "엔에스월드 청주",
+    "rank": 1
+  },
+  {
+    "title": "MYCEL 마이셀",
+    "categoryName": "연구 및 제품 개발",
+    "address": "대한민국 경기도 용인시 기흥구 고매로 125",
+    "city": "용인시",
+    "state": "경기도",
+    "phone": "+82 70-4157-1717",
+    "phoneUnformatted": "+827041571717",
+    "website": "http://www.mycelproject.com/",
+    "domain": "mycelproject.com",
+    "location": {
+      "lat": 37.2290813,
+      "lng": 127.1221792
+    },
+    "placeId": "ChIJc36g3F2hfDURhKvvCri0nko",
+    "searchString": "마이셀 경기",
+    "rank": 1
+  },
+  {
+    "title": "(주)에스폴리텍",
+    "categoryName": "플라스틱가공업체",
+    "address": "대한민국 충청북도 진천군 덕산읍 신척리 425-28",
+    "city": "진천군",
+    "state": "충청북도",
+    "phone": "+82 43-536-9191",
+    "phoneUnformatted": "+82435369191",
+    "website": "http://www.spolytech.com/",
+    "domain": "spolytech.com",
+    "totalScore": 5,
+    "reviewsCount": 2,
+    "location": {
+      "lat": 36.9332879,
+      "lng": 127.4975203
+    },
+    "placeId": "ChIJi16PirrHZDURg5-Sp3yhZ5c",
+    "facebooks": [
+      "https://www.facebook.com/profile.php?id=100082524162228"
+    ],
+    "youtubes": [
+      "https://www.youtube.com/@TV-fh1yg"
+    ],
+    "searchString": "에스폴리텍 진천",
+    "rank": 1
+  },
+  {
+    "title": "(주)유일",
+    "categoryName": "제조업체",
+    "address": "대한민국 서울특별시 종로구 숭인동 1385",
+    "city": "종로구",
+    "state": "서울특별시",
+    "phone": "+82 2-2232-0759",
+    "phoneUnformatted": "+82222320759",
+    "website": "http://www.yooill.co.kr/",
+    "domain": "yooill.co.kr",
+    "totalScore": 5,
+    "reviewsCount": 1,
+    "location": {
+      "lat": 37.5742977,
+      "lng": 127.0229013
+    },
+    "placeId": "ChIJdy8460ujfDUR-GpCEiH6CGE",
+    "emails": [
+      "yooill1565@naver.com"
+    ],
+    "youtubes": [
+      "https://www.youtube.com/channel/UCnN7GMCbiO8SzOMklL3wGMw"
+    ],
+    "searchString": "유일 경남",
+    "rank": 1
+  },
+  {
+    "title": "(주)앤에스월드",
+    "address": "대한민국 충청북도 청주시 북이면 옥수리",
+    "city": "청주시",
+    "state": "충청북도",
+    "phone": "+82 43-215-1630",
+    "phoneUnformatted": "+82432151630",
+    "totalScore": 4,
+    "reviewsCount": 2,
+    "location": {
+      "lat": 36.7669315,
+      "lng": 127.5586152
+    },
+    "placeId": "ChIJkWH1tJ7cZDUR5yTgUaa-txQ",
+    "searchString": "엔에스월드 청주",
+    "rank": 2
+  },
+  {
+    "title": "세림 안성사업장",
+    "categoryName": "제조업체",
+    "address": "대한민국 경기도 안성시 공단1로 81",
+    "city": "안성시",
+    "state": "경기도",
+    "phone": "+82 31-677-7155",
+    "phoneUnformatted": "+82316777155",
+    "website": "http://www.saelim.com/",
+    "domain": "saelim.com",
+    "location": {
+      "lat": 37.0157394,
+      "lng": 127.244179
+    },
+    "placeId": "ChIJj_hDYQA1ezURBX3IQhTsK1U",
+    "emails": [
+      "export@saelim.com"
+    ],
+    "searchString": "세림 진천",
+    "rank": 2
+  },
+  {
+    "title": "이필당",
+    "categoryName": "술집",
+    "address": "대한민국 서울특별시 영등포구 양평동4가 77-3",
+    "city": "영등포구",
+    "state": "서울특별시",
+    "phone": "+82 50-43142-1116",
+    "phoneUnformatted": "+8250431421116",
+    "totalScore": 4,
+    "reviewsCount": 16,
+    "location": {
+      "lat": 37.5357129,
+      "lng": 126.8956718
+    },
+    "placeId": "ChIJ0Y63ho-ffDURlV_wSEkEBps",
+    "searchString": "이필 서울",
+    "rank": 2
+  },
+  {
+    "title": "주식회사 이필",
+    "categoryName": "건설회사",
+    "address": "대한민국 서울특별시 송파구 문정동 테라타워 B 동 1210호",
+    "city": "송파구",
+    "state": "서울특별시",
+    "phone": "+82 2-2054-8273",
+    "phoneUnformatted": "+82220548273",
+    "website": "http://ipil.kr/",
+    "domain": "ipil.kr",
+    "location": {
+      "lat": 37.485555,
+      "lng": 127.1219126
+    },
+    "placeId": "ChIJBfgwCZOlfDURdFZ1xgfbpeo",
+    "emails": [
+      "ipil46@ipil.co.kr"
+    ],
+    "searchString": "이필 서울",
+    "rank": 1
+  },
+  {
+    "title": "(주)선재하이테크",
+    "categoryName": "제조업체",
+    "address": "대한민국 부산광역시 기장군 일광면 청광리 189-5",
+    "city": "기장군",
+    "state": "부산광역시",
+    "phone": "+82 51-720-7500",
+    "phoneUnformatted": "+82517207500",
+    "website": "http://www.sunstat.com/",
+    "domain": "sunstat.com",
+    "location": {
+      "lat": 35.2959605,
+      "lng": 129.2356789
+    },
+    "placeId": "ChIJZXMT79aFaDURcTjL-sIA2pE",
+    "emails": [
+      "info@sunstat.com"
+    ],
+    "youtubes": [
+      "https://www.youtube.com/@sunje623",
+      "https://www.youtube.com/channel/UCP9bLd8bd6PAan6Iz_eCS-A"
+    ],
+    "searchString": "선재하이테크 부산",
+    "rank": 1
+  },
+  {
+    "title": "유일직업교육학원",
+    "categoryName": "회계학원",
+    "address": "대한민국 경상남도 창원시 마산합포구 중앙북6길 114 KR",
+    "city": "창원시",
+    "state": "경상남도",
+    "phone": "+82 55-714-7788",
+    "phoneUnformatted": "+82557147788",
+    "website": "https://ssogalhead.wixsite.com/u1education",
+    "domain": "ssogalhead.wixsite.com",
+    "location": {
+      "lat": 35.2010193,
+      "lng": 128.5679517
+    },
+    "placeId": "ChIJRWDbtQoubzURlirAIX_gpww",
+    "searchString": "유일 경남",
+    "rank": 2
+  },
+  {
+    "title": "삼전순약공업(주)",
+    "categoryName": "화학 공장",
+    "address": "대한민국 경기도 평택시 산단로 16번길 117 KR",
+    "city": "평택시",
+    "state": "경기도",
+    "website": "http://www.samchun.com/kr/index.asp",
+    "domain": "samchun.com",
+    "totalScore": 3.8,
+    "reviewsCount": 5,
+    "location": {
+      "lat": 37.0352779,
+      "lng": 127.0812962
+    },
+    "placeId": "ChIJGfZp5tQ7ezUR5IdtBX9vjfI",
+    "emails": [
+      "tgLee@samchun.com",
+      "scv@samchun.com"
+    ],
+    "searchString": "삼전순약공업 평택",
+    "rank": 1
+  },
+  {
+    "title": "주식회사 금진",
+    "categoryName": "제조업체",
+    "address": "대한민국 충청북도 청주시 흥덕구 옥산면 환희길 337",
+    "city": "청주시",
+    "state": "충청북도",
+    "phone": "+82 43-278-2110",
+    "phoneUnformatted": "+82432782110",
+    "website": "https://www.geumzin.com/",
+    "domain": "geumzin.com",
+    "location": {
+      "lat": 36.6730451,
+      "lng": 127.352422
+    },
+    "placeId": "ChIJp2Tor7ErZTURv0EdEwq3L4w",
+    "facebooks": [
+      "https://www.facebook.com/geumzin"
+    ],
+    "youtubes": [
+      "https://www.youtube.com/channel/UCct0uioQr5RsuaN8tdDPDXQ"
+    ],
+    "searchString": "금진 청주",
+    "rank": 1
+  },
+  {
+    "title": "한국소방산업기술원",
+    "categoryName": "소방 컨설턴트",
+    "address": "대한민국 경기도 용인시 기흥구 지삼로 331",
+    "city": "용인시",
+    "state": "경기도",
+    "phone": "+82 31-289-2700",
+    "phoneUnformatted": "+82312892700",
+    "website": "http://www.kfi.or.kr/",
+    "totalScore": 4.1,
+    "reviewsCount": 74,
+    "location": {
+      "lat": 37.234745,
+      "lng": 127.1449626
+    },
+    "placeId": "ChIJFaeU--BPezURQhKcvJGY0x8",
+    "searchString": "한국소방산업기술원 용인",
+    "rank": 1
+  },
+  {
+    "title": "진천국가대표종합훈련원",
+    "categoryName": "스포츠 단지",
+    "address": "대한민국 충청북도 진천군 광혜원면 회죽리 105",
+    "city": "진천군",
+    "state": "충청북도",
+    "phone": "+82 43-531-0082",
+    "phoneUnformatted": "+82435310082",
+    "totalScore": 4.7,
+    "reviewsCount": 141,
+    "location": {
+      "lat": 36.9748278,
+      "lng": 127.4230509
+    },
+    "placeId": "ChIJCa7s9MzJZDURUXQX2Y-xaM8",
+    "searchString": "티비원 진천",
+    "rank": 2
+  },
+  {
+    "title": "이포트상사",
+    "categoryName": "회사",
+    "address": "대한민국 경기도 광주시 곤지암읍 삼리 142-2",
+    "city": "광주시",
+    "state": "경기도",
+    "phone": "+82 31-798-6064",
+    "phoneUnformatted": "+82317986064",
+    "location": {
+      "lat": 37.3514204,
+      "lng": 127.3239827
+    },
+    "placeId": "ChIJvadBCR5VYzURW2Fx3QRhoU8",
+    "searchString": "이포트 경기",
+    "rank": 1
+  },
+  {
+    "title": "진천군",
+    "address": "대한민국 충청북도",
+    "city": "진천군",
+    "state": "충청북도",
+    "location": {
+      "lat": 36.8548412,
+      "lng": 127.4341505
+    },
+    "placeId": "ChIJQSAi8A_PZDUR58l41c1uqyE",
+    "searchString": "DCT멀티리얼 진천",
+    "rank": 1
+  },
+  {
+    "title": "선재하이테크",
+    "categoryName": "제조업체",
+    "address": "대한민국 부산광역시 사상구 모라동 700-18",
+    "city": "사상구",
+    "state": "부산광역시",
+    "phone": "+82 51-301-9033",
+    "phoneUnformatted": "+82513019033",
+    "location": {
+      "lat": 35.1857188,
+      "lng": 128.9851776
+    },
+    "placeId": "ChIJcTNMACfAaDURKNRyEdNn37s",
+    "searchString": "선재하이테크 부산",
+    "rank": 2
+  },
+  {
+    "title": "(주)제이지로지스틱스",
+    "categoryName": "운송회사",
+    "address": "대한민국 충청북도 진천군 이월면 미잠리 60번지 KR",
+    "city": "진천군",
+    "state": "충청북도",
+    "location": {
+      "lat": 36.9289291,
+      "lng": 127.4788876
+    },
+    "placeId": "ChIJVb-4oDLGZDURhhFE93lpK4k",
+    "searchString": "제이지로지스틱스 음성",
+    "rank": 1
+  },
+  {
+    "title": "농업회사법인(주)이룸",
+    "categoryName": "제조업체",
+    "address": "대한민국 완도읍 가용리 1022-11번지 완도군 전라남도 KR",
+    "city": "완도군",
+    "phone": "+82 61-555-5468",
+    "phoneUnformatted": "+82615555468",
+    "location": {
+      "lat": 34.3238836,
+      "lng": 126.7472359
+    },
+    "placeId": "ChIJ-_t8VAblcjURLjgTm6_tq_4",
+    "searchString": "이롬농업회사법인 강원",
+    "rank": 1
+  },
+  {
+    "title": "마이셀럽스",
+    "categoryName": "회사 사무실",
+    "address": "대한민국 서울특별시 강남구 테헤란로5길 7",
+    "city": "강남구",
+    "state": "서울특별시",
+    "phone": "+82 2-6245-7403",
+    "phoneUnformatted": "+82262457403",
+    "website": "https://mycelebs.com/",
+    "totalScore": 4.9,
+    "reviewsCount": 15,
+    "location": {
+      "lat": 37.4992336,
+      "lng": 127.0292477
+    },
+    "placeId": "ChIJFeBSW1qhfDURcAylfrBqZeo",
+    "searchString": "마이셀 경기",
+    "rank": 1
+  },
+  {
+    "title": "금진",
+    "address": "대한민국 영광군",
+    "city": "영광군",
+    "phone": "+82 61-351-8655",
+    "phoneUnformatted": "+82613518655",
+    "totalScore": 4,
+    "reviewsCount": 2,
+    "location": {
+      "lat": 35.2724408,
+      "lng": 126.3880313
+    },
+    "placeId": "ChIJNTsmhF5icTUR_dOfIHWvXDc",
+    "searchString": "금진 청주",
+    "rank": 1
+  },
+  {
+    "title": "농업회사법인조인",
+    "categoryName": "제조업체",
+    "address": "대한민국 충청북도 음성군 맹동면 쌍정리 771",
+    "city": "음성군",
+    "state": "충청북도",
+    "phone": "+82 43-881-6238",
+    "phoneUnformatted": "+82438816238",
+    "location": {
+      "lat": 36.9185978,
+      "lng": 127.5640245
+    },
+    "placeId": "ChIJG9sDKLjAZDURr2K0cK08mTU",
+    "searchString": "조인 계란가공",
+    "rank": 2
+  },
+  {
+    "title": "대성계전(주)",
+    "categoryName": "제조업체",
+    "address": "대한민국 문경시",
+    "city": "문경시",
+    "phone": "+82 54-550-2500",
+    "phoneUnformatted": "+82545502500",
+    "website": "http://www.dsmeters.co.kr/",
+    "domain": "dsmeters.co.kr",
+    "totalScore": 4,
+    "reviewsCount": 1,
+    "location": {
+      "lat": 36.6482232,
+      "lng": 128.1494657
+    },
+    "placeId": "ChIJb9NRZFNDZDURKHtxxjCj8WA",
+    "searchString": "DIG에어가스 대전",
+    "rank": 1
+  },
+  {
+    "title": "삼진식품",
+    "categoryName": "도매업체",
+    "address": "대한민국 충청북도 진천군 덕산읍 구산리 448-1",
+    "city": "진천군",
+    "state": "충청북도",
+    "phone": "+82 43-536-6699",
+    "phoneUnformatted": "+82435366699",
+    "totalScore": 4.4,
+    "reviewsCount": 5,
+    "location": {
+      "lat": 36.879878,
+      "lng": 127.5118815
+    },
+    "placeId": "ChIJ2ef1vCrEZDURxtG8O89KWBw",
+    "searchString": "삼진푸드 진천",
+    "rank": 2
+  },
+  {
+    "title": "면사랑",
+    "categoryName": "음식점",
+    "address": "대한민국 제주시",
+    "city": "제주시",
+    "phone": "+82 64-757-3362",
+    "phoneUnformatted": "+82647573362",
+    "totalScore": 4.4,
+    "reviewsCount": 12,
+    "location": {
+      "lat": 33.497326,
+      "lng": 126.530419
+    },
+    "placeId": "ChIJF1AbhqX8DDUR07VeU_kzJA4",
+    "searchString": "면사랑 진천",
+    "rank": 1
+  },
+  {
+    "title": "삼전순약공업(주) 대구영업소",
+    "categoryName": "도매업체",
+    "address": "대한민국 대구광역시 북구 유통단지로8길 120 1층",
+    "city": "북구",
+    "state": "대구광역시",
+    "phone": "+82 53-710-6112",
+    "phoneUnformatted": "+82537106112",
+    "website": "http://www.samchun.com/kr/",
+    "domain": "samchun.com",
+    "location": {
+      "lat": 35.9077495,
+      "lng": 128.616875
+    },
+    "placeId": "ChIJM6S7hLPhZTURAPVJUoO_5dg",
+    "emails": [
+      "tgLee@samchun.com",
+      "scv@samchun.com"
+    ],
+    "searchString": "삼전순약공업 평택",
+    "rank": 1
+  }
+]

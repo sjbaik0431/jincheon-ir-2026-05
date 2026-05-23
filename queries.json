@@ -1,0 +1,308 @@
+[
+  {
+    "row_index": 4,
+    "company": "DIG에어가스",
+    "query": "DIG에어가스 대전",
+    "city": "대전"
+  },
+  {
+    "row_index": 5,
+    "company": "SK에코플랜트",
+    "query": "SK에코플랜트 서울",
+    "city": "서울"
+  },
+  {
+    "row_index": 6,
+    "company": "코리나",
+    "query": "코리나 진천",
+    "city": "진천"
+  },
+  {
+    "row_index": 7,
+    "company": "티비원",
+    "query": "티비원 진천군문백면문진로292-15",
+    "city": "진천군문백면문진로292-15"
+  },
+  {
+    "row_index": 8,
+    "company": "엠에스와이어",
+    "query": "엠에스와이어 진천",
+    "city": "진천"
+  },
+  {
+    "row_index": 9,
+    "company": "에이치케이이앤이",
+    "query": "에이치케이이앤이 청주",
+    "city": "청주"
+  },
+  {
+    "row_index": 10,
+    "company": "광스틸",
+    "query": "광스틸 청주",
+    "city": "청주"
+  },
+  {
+    "row_index": 11,
+    "company": "삼전순약공업㈜",
+    "query": "삼전순약공업㈜ 평택",
+    "city": "평택"
+  },
+  {
+    "row_index": 12,
+    "company": "엘이디라이텍㈜",
+    "query": "엘이디라이텍㈜ 세종",
+    "city": "세종"
+  },
+  {
+    "row_index": 13,
+    "company": "코스메카코리아",
+    "query": "코스메카코리아 음성",
+    "city": "음성"
+  },
+  {
+    "row_index": 14,
+    "company": "우정산업",
+    "query": "우정산업 서울",
+    "city": "서울"
+  },
+  {
+    "row_index": 15,
+    "company": "케미콘",
+    "query": "케미콘 진천",
+    "city": "진천"
+  },
+  {
+    "row_index": 16,
+    "company": "한국소방산업기술원",
+    "query": "한국소방산업기술원 경기용인",
+    "city": "경기용인"
+  },
+  {
+    "row_index": 17,
+    "company": "엔에스월드",
+    "query": "엔에스월드 청주",
+    "city": "청주"
+  },
+  {
+    "row_index": 18,
+    "company": "에스비티엘첨단소재",
+    "query": "에스비티엘첨단소재 경기",
+    "city": "경기"
+  },
+  {
+    "row_index": 19,
+    "company": "이포트",
+    "query": "이포트 경기",
+    "city": "경기"
+  },
+  {
+    "row_index": 20,
+    "company": "세림",
+    "query": "세림 진천",
+    "city": "진천"
+  },
+  {
+    "row_index": 21,
+    "company": "이롬농업회사법인㈜",
+    "query": "이롬농업회사법인㈜ 강원",
+    "city": "강원"
+  },
+  {
+    "row_index": 22,
+    "company": "수정케미칼",
+    "query": "수정케미칼 진천",
+    "city": "진천"
+  },
+  {
+    "row_index": 23,
+    "company": "금진",
+    "query": "금진 청주",
+    "city": "청주"
+  },
+  {
+    "row_index": 24,
+    "company": "유일",
+    "query": "유일 경남",
+    "city": "경남"
+  },
+  {
+    "row_index": 25,
+    "company": "마이셀",
+    "query": "마이셀 경기",
+    "city": "경기"
+  },
+  {
+    "row_index": 26,
+    "company": "에스폴리텍",
+    "query": "에스폴리텍 진천",
+    "city": "진천"
+  },
+  {
+    "row_index": 27,
+    "company": "선재하이테크",
+    "query": "선재하이테크 부산",
+    "city": "부산"
+  },
+  {
+    "row_index": 28,
+    "company": "이필",
+    "query": "이필 서울",
+    "city": "서울"
+  },
+  {
+    "row_index": 29,
+    "company": "두하",
+    "query": "두하 서울송파",
+    "city": "서울송파"
+  },
+  {
+    "row_index": 30,
+    "company": "넥스",
+    "query": "넥스 청주",
+    "city": "청주"
+  },
+  {
+    "row_index": 31,
+    "company": "퓨엠",
+    "query": "퓨엠 용인",
+    "city": "용인"
+  },
+  {
+    "row_index": 32,
+    "company": "건곤지오텍",
+    "query": "건곤지오텍 진천",
+    "city": "진천"
+  },
+  {
+    "row_index": 33,
+    "company": "대영농원",
+    "query": "대영농원 경북",
+    "city": "경북"
+  },
+  {
+    "row_index": 34,
+    "company": "엘리트산업",
+    "query": "엘리트산업 경기",
+    "city": "경기"
+  },
+  {
+    "row_index": 35,
+    "company": "그린광학",
+    "query": "그린광학 청주",
+    "city": "청주"
+  },
+  {
+    "row_index": 36,
+    "company": "삼진푸드-중개자",
+    "query": "삼진푸드-중개자 진천군덕산읍공장-진천테크노파크",
+    "city": "진천군덕산읍공장-진천테크노파크"
+  },
+  {
+    "row_index": 37,
+    "company": "한국바이오팜",
+    "query": "한국바이오팜 진천",
+    "city": "진천"
+  },
+  {
+    "row_index": 38,
+    "company": "국제전기㈜",
+    "query": "국제전기㈜ 서울",
+    "city": "서울"
+  },
+  {
+    "row_index": 39,
+    "company": "신규법인설립예정(업체명미상)",
+    "query": "신규법인설립예정(업체명미상) 한국",
+    "city": "한국"
+  },
+  {
+    "row_index": 40,
+    "company": "창성시트",
+    "query": "창성시트 경기",
+    "city": "경기"
+  },
+  {
+    "row_index": 41,
+    "company": "면사랑",
+    "query": "면사랑 진천",
+    "city": "진천"
+  },
+  {
+    "row_index": 42,
+    "company": "제이크컴퍼니",
+    "query": "제이크컴퍼니 서울",
+    "city": "서울"
+  },
+  {
+    "row_index": 43,
+    "company": "오션에스비(주)",
+    "query": "오션에스비(주) 음성",
+    "city": "음성"
+  },
+  {
+    "row_index": 44,
+    "company": "에코프로HN",
+    "query": "에코프로HN 청주",
+    "city": "청주"
+  },
+  {
+    "row_index": 45,
+    "company": "제이지로지스틱스",
+    "query": "제이지로지스틱스 음성",
+    "city": "음성"
+  },
+  {
+    "row_index": 46,
+    "company": "삼표레일웨이㈜",
+    "query": "삼표레일웨이㈜ 청주",
+    "city": "청주"
+  },
+  {
+    "row_index": 47,
+    "company": "제이엔티지",
+    "query": "제이엔티지 화성",
+    "city": "화성"
+  },
+  {
+    "row_index": 49,
+    "company": "조인",
+    "query": "조인 경기",
+    "city": "경기"
+  },
+  {
+    "row_index": 50,
+    "company": "DCT멀티리얼",
+    "query": "DCT멀티리얼 진천",
+    "city": "진천"
+  },
+  {
+    "row_index": 51,
+    "company": "일진테크",
+    "query": "일진테크 한국",
+    "city": "한국"
+  },
+  {
+    "row_index": 52,
+    "company": "제이컴",
+    "query": "제이컴 진천",
+    "city": "진천"
+  },
+  {
+    "row_index": 53,
+    "company": "삼양",
+    "query": "삼양 서울특별",
+    "city": "서울특별"
+  },
+  {
+    "row_index": 54,
+    "company": "화진",
+    "query": "화진 충북",
+    "city": "충북"
+  },
+  {
+    "row_index": 55,
+    "company": "경신전선",
+    "query": "경신전선 충남",
+    "city": "충남"
+  }
+]
