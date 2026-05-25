@@ -31,11 +31,20 @@ footer { text-align: center; margin-top: 40px; color: #888; font-size: 12px; }
 </header>
 
 <div class="audio-box">
-  <h3>🎧 음성 안내 — 신규 IR 442사 선정 사유 및 한계점</h3>
+  <h3>🎧 음성 안내 ① — 신규 IR 442사 선정 사유 및 한계점</h3>
   <div class="sub2">차분한 톤으로 6대 업종·5대 권역 선정 로직, 35개 검색 쿼리, 4가지 한계점까지 명료하게 설명합니다. (약 4분 30초)</div>
   <audio controls preload="metadata">
     <source src="narration_rationale.mp3" type="audio/mpeg">
     이 브라우저는 오디오를 지원하지 않습니다. <a href="narration_rationale.mp3">MP3 직접 다운로드</a>
+  </audio>
+</div>
+
+<div class="audio-box" style="background: linear-gradient(135deg, #27AE60, #52BE80);">
+  <h3>🎧 음성 안내 ② — 통합마스터 2차 필터링 결과 (949 → 166개)</h3>
+  <div class="sub2">949개 원본을 정예 166개로 5.7배 압축한 4단계 필터링 흐름, 5종 코드 체계, 4가지 한계점을 설명합니다. (약 6분)</div>
+  <audio controls preload="metadata">
+    <source src="narration_filter2.mp3" type="audio/mpeg">
+    이 브라우저는 오디오를 지원하지 않습니다. <a href="narration_filter2.mp3">MP3 직접 다운로드</a>
   </audio>
 </div>
 
@@ -57,8 +66,15 @@ footer { text-align: center; margin-top: 40px; color: #888; font-size: 12px; }
   <a href="jc분양상담리스트_v_with_ir.xlsx" class="card" download>
     <div class="icon">📊</div>
     <h2>통합 엑셀 (다운로드)</h2>
-    <p>원본 분양상담리스트 + DART corp_code · 구글맵 연락처 9개 컬럼 추가 + 신규 IR 타깃 442개사 시트.</p>
-    <div class="stat">XLSX · 105 KB</div>
+    <p>원본 분양상담리스트 + DART corp_code · 구글맵 연락처 9개 컬럼 추가 + 신규 IR 타깃 442개사 시트 + TTS 재생 버튼.</p>
+    <div class="stat">XLSX · 100+ KB</div>
+  </a>
+
+  <a href="통합마스터_2차필터링.xlsx" class="card" download style="border: 2px solid #27AE60;">
+    <div class="icon">🎯</div>
+    <h2>2차 필터링 결과 (NEW)</h2>
+    <p>949개 통합마스터를 정예 166개로 압축. 5종 코드(PRI/REG/IND/CON/IR_ID) + 100점 만점 점수화 + 필터링 설명 시트.</p>
+    <div class="stat">XLSX · 166개사 · 5.7배 압축</div>
   </a>
 </div>
 
