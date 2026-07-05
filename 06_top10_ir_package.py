@@ -90,7 +90,7 @@ for rank, (name, grade, score, ind, ceo, when, action) in enumerate(TOP10, 1):
 now = datetime.now().strftime("%Y-%m-%d %H:%M")
 doc = f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
-<title>진천메가폴리스 Top10 IR 방문 패키지</title>
+<title>충북의 산업단지 Top10 IR 방문 패키지</title>
 <style>
 @page {{ size: A4; margin: 12mm; }}
 body {{ font-family: 'Malgun Gothic', 'Noto Sans KR', sans-serif; max-width: 1100px; margin: 0 auto; padding: 20px; background: #F5F7FA; color: #222; }}
@@ -114,8 +114,8 @@ a {{ color: #2E75B6; }}
 </style></head>
 <body>
 <button class="print-btn" onclick="window.print()">🖨 인쇄/PDF 저장</button>
-<h1>🏭 진천메가폴리스 Top 10 IR 방문 패키지</h1>
-<div class="sub">생성: {now} | 진천메가폴리스개발(주) | 분양상담 상위 10개사 (S 1 + A 4 + B 5)</div>
+<h1>🏭 충북의 산업단지 Top 10 IR 방문 패키지</h1>
+<div class="sub">생성: {now} | 충북의 산업단지개발(주) | 분양상담 상위 10개사 (S 1 + A 4 + B 5)</div>
 {rows_html}
 <div style="text-align:center; padding: 20px; color:#888; font-size:12px;">
   자료 출처: 분양상담리스트 + DART(opendart MCP) + Google Maps(Apify lukaskrivka/google-maps-with-contact-details)

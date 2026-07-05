@@ -147,7 +147,7 @@ for g in gmaps_new:
 now_kst = datetime.now().strftime("%Y-%m-%d %H:%M")
 html_doc = f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
-<title>진천메가폴리스 IR 타깃 지도 — {now_kst}</title>
+<title>충북의 산업단지 IR 타깃 지도 — {now_kst}</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <style>
@@ -167,8 +167,8 @@ header .sub {{ font-size: 13px; opacity: 0.85; margin-top: 4px; }}
 </style></head>
 <body>
 <header>
-  <h1>🏭 진천메가폴리스 IR 타깃 지도</h1>
-  <div class="sub">생성: {now_kst} | 진천메가폴리스개발(주) | Apify + Google Maps</div>
+  <h1>🏭 충북의 산업단지 IR 타깃 지도</h1>
+  <div class="sub">생성: {now_kst} | 충북의 산업단지개발(주) | Apify + Google Maps</div>
 </header>
 <div id="stats">
   <div class="stat"><div class="num">{len(existing_markers)}</div><div class="label">기존 상담 기업 (지도 표시)</div></div>
@@ -182,8 +182,8 @@ var map = L.map('map').setView([{JINCHEON_LAT}, {JINCHEON_LNG}], 9);
 L.tileLayer('https://{{s}}.tile.openstreetmap.org/{{z}}/{{x}}/{{y}}.png', {{maxZoom: 18, attribution: '© OpenStreetMap'}}).addTo(map);
 
 var jincheon = L.circle([{JINCHEON_LAT}, {JINCHEON_LNG}], {{radius: 30000, color: '#E74C3C', fillColor: '#E74C3C', fillOpacity: 0.1}}).addTo(map);
-jincheon.bindTooltip('진천메가폴리스 30km 권역', {{permanent: false}});
-L.marker([{JINCHEON_LAT}, {JINCHEON_LNG}], {{icon: L.divIcon({{html: '🏭', iconSize: [30, 30], className: 'jincheon-icon'}})}}).addTo(map).bindPopup('<b>진천메가폴리스</b><br>충북 진천군');
+jincheon.bindTooltip('충북의 산업단지 30km 권역', {{permanent: false}});
+L.marker([{JINCHEON_LAT}, {JINCHEON_LNG}], {{icon: L.divIcon({{html: '🏭', iconSize: [30, 30], className: 'jincheon-icon'}})}}).addTo(map).bindPopup('<b>충북의 산업단지</b><br>충북 진천군');
 
 var existing = {json.dumps(existing_markers, ensure_ascii=False)};
 var newTargets = {json.dumps(new_markers, ensure_ascii=False)};
@@ -216,7 +216,7 @@ var legend = L.control({{position: 'bottomright'}});
 legend.onAdd = function() {{
   var div = L.DomUtil.create('div', 'legend');
   div.innerHTML = '<b>범례</b><br>'
-    + '<span class="dot" style="background:#E74C3C"></span> 진천메가폴리스 권역<br>'
+    + '<span class="dot" style="background:#E74C3C"></span> 충북의 산업단지 권역<br>'
     + '<span class="dot" style="background:#1F4E79"></span> 기존 상담 ' + existing.length + '개사<br>'
     + '<span class="dot" style="background:#27AE60"></span> 신규 IR 타깃 ' + newTargets.length + '개사';
   return div;
